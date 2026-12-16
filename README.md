@@ -108,13 +108,13 @@ selalu dinyalakan.
 2. Buka Command Prompt di folder tersebut, lalu jalankan:
 
 ```bat
-run_counter.bat --url "rtsp://USERNAME:PASSWORD@172.16.1.66:554/PATH_STREAM"
+run_counter.bat --url "rtsp://USERNAME:PASSWORD@IPMU:554/PATH_STREAM"
 ```
 
 atau tanpa `.bat` (setelah dependensi terpasang):
 
 ```bat
-python people_counter.py --url "rtsp://USERNAME:PASSWORD@172.16.1.66:554/PATH_STREAM"
+python people_counter.py --url "rtsp://USERNAME:PASSWORD@IPMU:554/PATH_STREAM"
 ```
 
 3. Jendela live muncul dengan kotak deteksi dan jumlah orang.
@@ -134,7 +134,7 @@ python people_counter.py --url "rtsp://USERNAME:PASSWORD@172.16.1.66:554/PATH_ST
 | Dahua / Imou (DVR) | `rtsp://user:pass@IP:554/cam/realmonitor?channel=1&subtype=0` | `subtype=1` |
 | TP-Link Tapo | `rtsp://user:pass@IP:554/stream1` | `rtsp://user:pass@IP:554/stream2` |
 
-### EZVIZ — langkah cepat (kamera di 172.16.1.66)
+### EZVIZ — langkah cepat (kamera di IPMU)
 
 1. **Aktifkan RTSP dulu** — di kebanyakan model EZVIZ RTSP mati secara default
    sejak firmware ~2023. Di aplikasi EZVIZ: ikon profil kiri atas →
@@ -145,11 +145,11 @@ python people_counter.py --url "rtsp://USERNAME:PASSWORD@172.16.1.66:554/PATH_ST
    6 huruf kapital** di stiker bawah kamera — *bukan* password akun EZVIZ.
 3. **URL yang dicoba pertama (sub stream, paling ringan untuk counting):**
    ```bat
-   run_counter.bat --url "rtsp://admin:KODEVERIFIKASI@172.16.1.66:554/h264/ch1/sub/av_stream"
+   run_counter.bat --url "rtsp://admin:KODEVERIFIKASI@IPMU:554/h264/ch1/sub/av_stream"
    ```
    Untuk kualitas penuh ganti `sub` dengan `main`.
 4. **Kalau URL di atas ditolak, coba varian Hikvision** (beberapa model EZVIZ
-   menjawab di jalur ini): `rtsp://admin:KODEVERIFIKASI@172.16.1.66:554/Streaming/Channels/102`
+   menjawab di jalur ini): `rtsp://admin:KODEVERIFIKASI@IPMU:554/Streaming/Channels/102`
    (101 = main stream). Kalau keduanya gagal, matikan dulu **enkripsi video**
    di aplikasi EZVIZ, lalu tes lagi di VLC.
 5. **Catatan model:** kamera EZVIZ bertenaga baterai (seri BC) dan bel pintu
@@ -157,7 +157,7 @@ python people_counter.py --url "rtsp://USERNAME:PASSWORD@172.16.1.66:554/PATH_ST
    dan firmware terbaru juga sudah menghapusnya — kalau menu RTSP tidak ada di
    aplikasi, kemungkinan modelnya memang tidak menyediakannya.
 
-Untuk kamera di `172.16.1.66`, gunakan IP itu. **Disarankan sub stream** —
+Untuk kamera di `IPMU`, gunakan IP itu. **Disarankan sub stream** —
 resolusi lebih kecil, deteksi jauh lebih ringan di CPU, akurasi hitung
 untuk ruangan umumnya tetap cukup.
 

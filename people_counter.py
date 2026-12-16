@@ -90,7 +90,7 @@ Tiga mode:
                  (requirements-face.txt).
 
 Contoh:
-  python people_counter.py --url "rtsp://admin:pass@172.16.1.66:554/..."
+  python people_counter.py --url "rtsp://admin:pass@IPMU:554/..."
   python people_counter.py --url "rtsp://..." --roi 0.1,0.15,0.9,1.0
   python people_counter.py --url "rtsp://..." --mode occupancy --line-pos 0.55
   python people_counter.py --url "rtsp://..." --mode customers \
@@ -1991,7 +1991,7 @@ def main():
               f"cepat / wajah kecil lebih mungkin terlewat.")
     if not args.url:
         print("ERROR: URL RTSP kosong. Isi lewat --url atau env CCTV_RTSP_URL.")
-        print('Contoh: python people_counter.py --url "rtsp://user:pass@172.16.1.66:554/..."')
+        print('Contoh: python people_counter.py --url "rtsp://user:pass@IPMU:554/..."')
         sys.exit(2)
 
     try:
