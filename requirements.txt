@@ -1,0 +1,8 @@
+# Versi PyTorch DIKUNCI: build 2.5.1 (CUDA 12.1) adalah yang terbukti
+# mendukung GTX 1060 (Pascal / sm_61). Build pip terbaru bisa gagal
+# membaca GPU ini. run_counter.bat memasangnya dari index cu121.
+torch==2.5.1
+torchvision==0.20.1
+ultralytics>=8.0
+opencv-python>=4.8
+numpy>=1.24

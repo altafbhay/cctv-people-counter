@@ -1,0 +1,9 @@
+# Dependensi OPSIONAL untuk mode wajah (--faces, InsightFace).
+# Pasang hanya jika memakai --faces:
+#   pip install -r requirements-face.txt
+insightface>=0.7.3
+# Dipin ke build CUDA 12 (1.20.2). JANGAN pakai onnxruntime-gpu versi terbaru:
+# build CUDA 13-nya gagal load di samping PyTorch cu121 (cublasLt64_13.dll tidak
+# ditemukan) sehingga deteksi wajah jatuh ke CPU, dan CUDA 13 sudah tidak
+# mendukung GPU Pascal seperti GTX 1060.
+onnxruntime-gpu==1.20.2

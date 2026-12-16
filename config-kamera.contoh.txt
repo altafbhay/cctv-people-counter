@@ -1,0 +1,12 @@
+# Contoh konfigurasi kamera untuk JALANKAN-SEMUA.bat
+# Cara pakai paling mudah: JANGAN edit file contoh ini.
+# Klik dua kali JALANKAN-SEMUA.bat, paste URL RTSP saat diminta,
+# dan launcher akan membuat config-kamera.txt secara otomatis.
+#
+# Bila ingin membuat manual, salin file ini menjadi:
+#   config-kamera.txt
+# lalu ganti baris URL placeholder di bawah dengan URL kamera asli.
+# Baris komentar diawali tanda # dan diabaikan.
+# PENTING: config-kamera.txt berisi kredensial kamera.
+# Jangan bagikan file itu dan jangan masukkan ke zip/backup publik.
+rtsp://USERNAME:PASSWORD@IP_KAMERA:554/PATH_STREAM

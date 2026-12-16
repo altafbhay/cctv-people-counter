@@ -1,0 +1,26 @@
+# Kredensial & konfigurasi kamera asli — jangan pernah di-commit
+config-kamera.txt
+cameras.json
+
+# Data wajah & database runtime
+enrolled/*
+!enrolled/README.txt
+faces/
+known_faces.db
+customers.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Output & state runtime
+counts*.csv
+runtime/
+*.log
+
+# Python & model
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pt
